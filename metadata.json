@@ -1,0 +1,6 @@
+{
+  "name": "MECH//CORE",
+  "description": "An offline futuristic modular mech combat simulation, dynamic sandbox workshop, adaptive AI telemetry engine, and progression suite built on high-performance Material 3.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
